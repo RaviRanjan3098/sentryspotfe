@@ -24,9 +24,8 @@ const Header = () => {
   return (
     // <!-- Main Header-->
     <header
-      className={`main-header header-style-four  ${
-        navbar ? "fixed-header animated slideInDown" : ""
-      }`}
+      className={`main-header header-style-four  ${navbar ? "fixed-header animated slideInDown" : ""
+        }`}
     >
       <div className="container-fluid">
         {/* <!-- Main box --> */}
@@ -34,15 +33,15 @@ const Header = () => {
           {/* <!--Nav Outer --> */}
           <div className="nav-outer">
             <div className="logo-box">
-            <div className="me-10">
-              <Link to="/">
-              <img
-                                        alt="brand"
-                                        src={logo}
-                                       className="h-28 w-28"
-                                    />
-              </Link>
-            </div>
+              <div className="me-10">
+                <Link to="/">
+                  <img
+                    alt="brand"
+                    src={logo}
+                    className="h-28 w-28"
+                  />
+                </Link>
+              </div>
             </div>
             {/* End .logo-box */}
 
